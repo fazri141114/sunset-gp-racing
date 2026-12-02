@@ -1,0 +1,1 @@
+[{"name":"1-cover.jpg","query":"?shot=race","wait_ms":700},{"name":"2-start.jpg","query":"?shot=start","wait_ms":1200},{"name":"3-finish.jpg","query":"?shot=finish","wait_ms":1200},{"name":"4-results.jpg","query":"?shot=results","wait_ms":1500}]
